@@ -482,7 +482,7 @@ def create_gif_mapa_estados_casos(output_filename):
 
     #print(sorted_files)
 
-create_gif_mapa_estados_casos('inc_hom_culp_mex_casos.gif')
+create_gif_mapa_estados_casos('inc_hom_dol_mex_casos.gif')
 
 # %%
 
@@ -517,7 +517,7 @@ def create_avi_mapa_estados_percapita(output_filename):
 # Se muestra un mensaje indicando que se ha creado el archivo de video AVI.
     print(f'Archivo de video AVI creado: {output_filename}')
 
-create_avi_mapa_estados_percapita('inc_hom_culp_mex_percapita.avi')
+create_avi_mapa_estados_percapita('inc_hom_dol_mex_percapita.avi')
 
 # %%
 import cv2
@@ -543,7 +543,7 @@ def create_avi_mapa_estados_casos(output_filename):
 
     print(f'Archivo de video AVI creado: {output_filename}')
 
-create_avi_mapa_estados_casos('inc_hom_culp_mex_casos.avi')
+create_avi_mapa_estados_casos('inc_hom_dol_mex_casos.avi')
 
 # %%
 
