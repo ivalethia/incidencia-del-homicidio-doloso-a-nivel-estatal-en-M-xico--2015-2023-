@@ -187,7 +187,7 @@ def plot_homicide_incidence(year, month):
 
     fig, ax = plt.subplots(figsize=(10,6), dpi=250)
 
-    datos.plot(f'{month_name}_percapita', ax=ax, edgecolor='#d3d3d3', linewidth=0.2, legend=True, colormap=cmap_inverted, vmin=0.0000, vmax=0.00013).set_title(f'Incidencia de homicidios culposos (corregido\n per capita) en {month_name} del {year}')
+    datos.plot(f'{month_name}_percapita', ax=ax, edgecolor='#d3d3d3', linewidth=0.2, legend=True, colormap=cmap_inverted, vmin=0.0000, vmax=0.00013).set_title(f'Incidencia de homicidios dolosos (corregido\n per capita) en {month_name} del {year}')
     estados.plot(ax=ax, color='none', edgecolor='black', linewidth=0.5)
     # Guardar el mapa en formato PNG
     fig.savefig(f'mapa_estados_percapita_{year}_{month}.png', dpi=500)
@@ -325,7 +325,7 @@ def plot_homicide_incidence2(year, month):
     fig, ax = plt.subplots(figsize=(10,6), dpi=250)
 
 # Se traza el mapa utilizando la columna correspondiente al mes de datos, donde el nombre de la columna se obtiene mediante f-strings y se pasa a datos.plot. Se especifican los parámetros de estilo, como el color de borde, el ancho de línea y la escala de colores invertida. También se establecen los límites mínimo (vmin) y máximo (vmax) para el colorbar. A continuación, se dibujan los límites de los estados en el mismo eje utilizando estados.plot.
-    datos.plot(f'{month_name}', ax=ax, edgecolor='#d3d3d3', linewidth=0.2, legend=True, colormap=cmap_inverted, vmin=0.0, vmax=325.0).set_title(f'Incidencia de homicidios culposos\n (número de casos) en {month_name} del {year}')
+    datos.plot(f'{month_name}', ax=ax, edgecolor='#d3d3d3', linewidth=0.2, legend=True, colormap=cmap_inverted, vmin=0.0, vmax=325.0).set_title(f'Incidencia de homicidios dolosos\n (número de casos) en {month_name} del {year}')
     estados.plot(ax=ax, color='none', edgecolor='black', linewidth=0.5)
 
 # Se guarda la figura en un archivo PNG utilizando el método savefig. El archivo se guarda en la ubicación especificada en la ruta con nombres que contienen el año y el mes. Luego, se muestra el gráfico utilizando plt.show().
@@ -460,7 +460,7 @@ def create_gif_mapa_estados_percapita(output_filename):
 
     #print(sorted_files)
 
-create_gif_mapa_estados_percapita('inc_hom_culp_mex_percapita.gif')
+create_gif_mapa_estados_percapita('inc_hom_dol_mex_percapita.gif')
 
 # %%
 import imageio
